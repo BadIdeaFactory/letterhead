@@ -20,7 +20,7 @@
     "jspdf": "4.2.1",
     "marked": "18.2.0",
     "marked-smartypants": "1.1.12",
-    "svelte": "5.57.3"
+    "svelte": "5.63.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
